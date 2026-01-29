@@ -1,0 +1,5 @@
+{
+  "name": "AutoStudio Pro",
+  "description": "Transform casual car photos into professional studio renders using Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
